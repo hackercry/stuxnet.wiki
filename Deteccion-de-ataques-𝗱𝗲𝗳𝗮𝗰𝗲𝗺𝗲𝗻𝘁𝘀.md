@@ -10,15 +10,19 @@ Link: https://www.incibe.es/aprendeciberseguridad/defacement
 
 Link: https://www.imperva.com/learn/application-security/website-defacement-attack/
 
-3. En el siguiente link, Hong Kong Computer Emergency nos cuenta el impacto que tienen este tipo de ataques en la parte que dice "Impact of Defacement Attacks".
+3. En este articulo de incibe, nos da a conocer las motivaciones o principales motivaciones que puede tener un ciberdelincuente para quejecutar un ataque  defacement.
+
+Link: https://www.incibe.es/empresas/blog/protegete-frente-al-defacement-y-no-le-cambien-cara-tu-web
+
+4. En el siguiente link, Hong Kong Computer Emergency nos cuenta el impacto que tienen este tipo de ataques en la parte que dice "Impact of Defacement Attacks".
 
 Link: https://www.hkcert.org/blog/defacement-attacks-understanding-and-prevention
 
-4. El articulo, "Security control for website defacement" elaborado por varios MSc y PHd, del grupo de investigacion de la universidad Icesi en Cali, Colombia, nos cuenta en la pagina 4 como hacer "Revisión de técnicas de detección de ataques web".
+5. El articulo, "Security control for website defacement" elaborado por varios MSc y PHd, del grupo de investigacion de la universidad Icesi en Cali, Colombia, nos cuenta en la pagina 4 como hacer "Revisión de técnicas de detección de ataques web".
 
 Link: https://www.redalyc.org/pdf/4115/411552077002.pdf
 
-5. Tambien en el mismo documento el pa pagina 6 encontraremos "Soluciones existentes", para este tipo de ataque, nos cuentan acerca de Control de seguridad contra defacement de sitios web, el cual describen en 3 fases:
+6. Tambien en el mismo documento el pa pagina 6 encontraremos "Soluciones existentes", para este tipo de ataque, nos cuentan acerca de Control de seguridad contra defacement de sitios web, el cual describen en 3 fases:
 
 **Fase I: activación del control.**
 **Fase II: Cálculo del valor de comprobación (checksum).**
@@ -26,10 +30,22 @@ Link: https://www.redalyc.org/pdf/4115/411552077002.pdf
 
 Link: https://www.redalyc.org/pdf/4115/411552077002.pdf
 
-6. Un Framework de tacticas, tecnicas y procedimientos como lo es Mitre Attack, tambien nos muestra informacion acerca de este ataque, nos cuenta tambien que hay dos tipos de Defacement:
+7. Un Framework de tacticas, tecnicas y procedimientos como lo es Mitre Attack, tambien nos muestra informacion acerca de este ataque, nos cuenta tambien que hay dos tipos de Defacement:
 
 **Defacement: Internal Defacement**
 Link: https://attack.mitre.org/techniques/T1491/001/
 
 **Defacement: External Defacement**
-https://attack.mitre.org/techniques/T1491/002/
+Link: https://attack.mitre.org/techniques/T1491/002/
+
+8. Este tipo de ataques se pueden mitigar utilizando una tecnica bastante conocida que nos recomienda Mitre Attack, la cual es realizar y almacenar copias de seguridad de los datos de los sistemas tanto de usuarios finales como de servidores criticos.
+
+Link: https://attack.mitre.org/mitigations/M1053/
+
+9. Intentamos buscar una pagina que haya sido victima de este tipo de ataque con el siguiente comando mediante google dorks "Hacked by" site:gov.co, efectivamente encontramos que la pagina, publicaciones judiciales de cali fue atacada con 𝗱𝗲𝗳𝗮𝗰𝗲𝗺𝗲𝗻𝘁𝘀
+
+Link: https://publicacionesjuridicas.cali.gov.co/ajax_image/pwn.html
+
+10. Navegando e investigando logre encontrar un lin donde dice detalladamente como se puede hacer este tipo de ataques, es decir, una demo practica.
+
+Link: https://medium.com/@Absolute_Z3r0/protection-from-digital-graffiti-all-you-need-to-know-about-website-defacement-attacks-a6a3892dd255
