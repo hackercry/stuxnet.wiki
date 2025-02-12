@@ -49,3 +49,7 @@ Link: https://publicacionesjuridicas.cali.gov.co/ajax_image/pwn.html
 10. Navegando e investigando logre encontrar un lin donde dice detalladamente como se puede hacer este tipo de ataques, es decir, una demo practica.
 
 Link: https://medium.com/@Absolute_Z3r0/protection-from-digital-graffiti-all-you-need-to-know-about-website-defacement-attacks-a6a3892dd255
+
+11. Por ultimo en la biblioteca de la UNIR encontre un articulo que lleva por titulo "How to protect your website against defacement attacks", publicado en noviembre 2023, por ContentEngine LLC, a Florida limited liability company quien nos da varias buenas practicas para protegernos de este tipo de ataques.
+
+Link: https://www.proquest.com/docview/2891126229/fulltext/678D6F823304F62PQ/1?accountid=142712&sourcetype=Wire%20Feeds
