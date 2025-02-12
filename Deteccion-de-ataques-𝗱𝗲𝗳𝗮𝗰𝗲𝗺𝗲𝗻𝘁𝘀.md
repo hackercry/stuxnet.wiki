@@ -25,3 +25,11 @@ Link: https://www.redalyc.org/pdf/4115/411552077002.pdf
 **Fase III: verificación y restauración.**
 
 Link: https://www.redalyc.org/pdf/4115/411552077002.pdf
+
+6. Un Framework de tacticas, tecnicas y procedimientos como lo es Mitre Attack, tambien nos muestra informacion acerca de este ataque, nos cuenta tambien que hay dos tipos de Defacement:
+
+**Defacement: Internal Defacement**
+Link: https://attack.mitre.org/techniques/T1491/001/
+
+**Defacement: External Defacement**
+https://attack.mitre.org/techniques/T1491/002/
