@@ -53,3 +53,9 @@ Link: https://medium.com/@Absolute_Z3r0/protection-from-digital-graffiti-all-you
 11. Por ultimo en la biblioteca de la UNIR encontre un articulo que lleva por titulo "How to protect your website against defacement attacks", publicado en noviembre 2023, por ContentEngine LLC, a Florida limited liability company quien nos da varias buenas practicas para protegernos de este tipo de ataques.
 
 Link: https://www.proquest.com/docview/2891126229/fulltext/678D6F823304F62PQ/1?accountid=142712&sourcetype=Wire%20Feeds
+
+12. Adicional quiero que sea observado este documento eque es una tesis para ESPECIALIZACIÓN EN SEGURIDAD INFORMÁTICA, realizada por ORGE ELIECER AMOROCHO MATEUS para la UNAD, que contiene informacion muy importante, por ejemplo:
+
+- ESCENARIO PROPUESTO DEL CASO DE ESTUDIO (Pag. 48)
+
+Link: https://repository.unad.edu.co/jspui/bitstream/10596/36690/3/jeamorochom..pdf
